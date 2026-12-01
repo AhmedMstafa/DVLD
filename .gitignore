@@ -46,4 +46,5 @@ Desktop.ini
 *~
 *.swp
 *.bak
+!DVLD.bak
 *.tmp
